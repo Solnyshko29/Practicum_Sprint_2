@@ -16,7 +16,7 @@ public class Apple extends Food{
 
     @Override
     public double getDiscount(){
-        if (colour == RED){
+        if (colour.equals(RED)){
             return DISCOUNT_60;
         } else {
             return DISCOUNT_0;
